@@ -1,4 +1,4 @@
-# 📅 Gestor de Planes Sociales
+# 📅 SocialPlanManager
 
 A terminal-based Java application for managing social plans and activities. Users can register, create events, join plans, add activities, and rate their experiences — all from the command line.
 
